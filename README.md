@@ -1,16 +1,72 @@
-# React + Vite
+# Pokédex
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React Pokédex that lets you browse Pokémon from the [PokéAPI](https://pokeapi.co/), move through result pages, and open a detailed entry for each Pokémon.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse Pokémon in a card-based list
+- Navigate between API result pages with Previous and Next controls
+- Disabled pagination controls when no previous or next page is available
+- Open an individual Pokémon entry at `/pokemon/:id`
+- View a Pokémon's artwork, height, weight, and types
+- Shared Pokédex heading that links back to the home page
+- Search input ready for search functionality
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- React Router
+- Axios
+- PokéAPI
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+### Installation
+
+```bash
+git clone <your-repository-url>
+cd pokedex
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Vite will print the local URL in the terminal, usually `http://localhost:5173`.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the Vite development server. |
+| `npm run build` | Creates an optimized production build in `dist/`. |
+| `npm run preview` | Serves the production build locally. |
+| `npm run lint` | Runs ESLint across the project. |
+
+## Project structure
+
+```text
+src/
+├── components/
+│   ├── Pokedex/          # Home-page layout
+│   ├── Pokemon/          # Pokémon list card
+│   ├── PokemonDetails/   # Individual Pokémon entry
+│   ├── PokemonList/      # API fetching and pagination
+│   └── Search/           # Search input UI
+├── Routes/               # Application routes
+├── App.jsx               # Shared application shell and heading
+└── main.jsx              # React and router bootstrap
+```
+
+## Data source
+
+Pokémon data and artwork are retrieved from the public [PokéAPI](https://pokeapi.co/). An internet connection is required while using the app.

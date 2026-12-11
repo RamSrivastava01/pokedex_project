@@ -23,7 +23,7 @@ function PokemonDetails() {
          }),
       });
    }
-   console.log({ pokemon });
+
    useEffect(() => {
       downloadPokemon();
    }, []);
@@ -53,7 +53,9 @@ function PokemonDetails() {
                   <span className="pokemon-stat-label">Type</span>
                   <span className="pokemon-type-list">
                      {pokemon.types?.map((type) => (
-                        <span className="pokemon-type" key={type}>{type}</span>
+                        <span className="pokemon-type" key={type}>
+                           {type}
+                        </span>
                      ))}
                   </span>
                </div>
