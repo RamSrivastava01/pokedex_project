@@ -14,23 +14,43 @@
    margin: 0 auto 1.75rem;
    background: 
       /* Large glowing blue camera sensor */
-      radial-gradient(circle at 18px 18px, #e0f2fe 12%, #38bdf8 45%, #0284c7 75%, #0369a1 100%),
+      radial-gradient(
+         circle at 18px 18px,
+         #e0f2fe 12%,
+         #38bdf8 45%,
+         #0284c7 75%,
+         #0369a1 100%
+      ),
       /* Red indicator light */
-      radial-gradient(circle at 60px 18px, #fca5a5 15%, #ef4444 65%, #991b1b 100%),
+      radial-gradient(
+            circle at 60px 18px,
+            #fca5a5 15%,
+            #ef4444 65%,
+            #991b1b 100%
+         ),
       /* Yellow indicator light */
-      radial-gradient(circle at 84px 18px, #fef08a 15%, #eab308 65%, #854d0e 100%),
+      radial-gradient(
+            circle at 84px 18px,
+            #fef08a 15%,
+            #eab308 65%,
+            #854d0e 100%
+         ),
       /* Green indicator light */
-      radial-gradient(circle at 108px 18px, #86efac 15%, #22c55e 65%, #166534 100%),
-      /* Housing frame */
-      linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
-   background-size: 
+      radial-gradient(
+            circle at 108px 18px,
+            #86efac 15%,
+            #22c55e 65%,
+            #166534 100%
+         ),
+      /* Housing frame */ linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+   background-size:
       32px 32px,
       13px 13px,
       13px 13px,
       13px 13px,
       100% 100%;
    background-repeat: no-repeat;
-   background-position: 
+   background-position:
       2px 2px,
       54px 11px,
       78px 11px,
@@ -38,27 +58,31 @@
       0 0;
    border-radius: 9999px;
    border: 2px solid rgba(255, 255, 255, 0.4);
-   box-shadow: 
+   box-shadow:
       0 0 20px rgba(14, 165, 233, 0.45),
       0 6px 16px rgba(0, 0, 0, 0.12);
    animation: pulse-sensor 3.5s ease-in-out infinite;
 }
 
 @keyframes pulse-sensor {
-   0%, 100% {
-      box-shadow: 
+   0%,
+   100% {
+      box-shadow:
          0 0 16px rgba(14, 165, 233, 0.4),
          0 6px 16px rgba(0, 0, 0, 0.12);
    }
    50% {
-      box-shadow: 
+      box-shadow:
          0 0 26px rgba(14, 165, 233, 0.75),
          0 6px 16px rgba(0, 0, 0, 0.12);
    }
 }
 
 .pokedex-wrapper > h1 {
-   font-family: 'Outfit', -apple-system, sans-serif;
+   font-family:
+      "Outfit",
+      -apple-system,
+      sans-serif;
    font-size: clamp(2.5rem, 5.5vw, 4.2rem);
    font-weight: 900;
    letter-spacing: -0.02em;
@@ -92,23 +116,43 @@
    margin: 0 auto 1.75rem;
    background: 
       /* Large glowing blue camera sensor */
-      radial-gradient(circle at 18px 18px, #e0f2fe 12%, #38bdf8 45%, #0284c7 75%, #0369a1 100%),
+      radial-gradient(
+         circle at 18px 18px,
+         #e0f2fe 12%,
+         #38bdf8 45%,
+         #0284c7 75%,
+         #0369a1 100%
+      ),
       /* Red indicator light */
-      radial-gradient(circle at 60px 18px, #fca5a5 15%, #ef4444 65%, #991b1b 100%),
+      radial-gradient(
+            circle at 60px 18px,
+            #fca5a5 15%,
+            #ef4444 65%,
+            #991b1b 100%
+         ),
       /* Yellow indicator light */
-      radial-gradient(circle at 84px 18px, #fef08a 15%, #eab308 65%, #854d0e 100%),
+      radial-gradient(
+            circle at 84px 18px,
+            #fef08a 15%,
+            #eab308 65%,
+            #854d0e 100%
+         ),
       /* Green indicator light */
-      radial-gradient(circle at 108px 18px, #86efac 15%, #22c55e 65%, #166534 100%),
-      /* Housing frame */
-      linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
-   background-size: 
+      radial-gradient(
+            circle at 108px 18px,
+            #86efac 15%,
+            #22c55e 65%,
+            #166534 100%
+         ),
+      /* Housing frame */ linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+   background-size:
       32px 32px,
       13px 13px,
       13px 13px,
       13px 13px,
       100% 100%;
    background-repeat: no-repeat;
-   background-position: 
+   background-position:
       2px 2px,
       54px 11px,
       78px 11px,
@@ -116,27 +160,31 @@
       0 0;
    border-radius: 9999px;
    border: 2px solid rgba(255, 255, 255, 0.4);
-   box-shadow: 
+   box-shadow:
       0 0 20px rgba(14, 165, 233, 0.45),
       0 6px 16px rgba(0, 0, 0, 0.12);
    animation: pulse-sensor 3.5s ease-in-out infinite;
 }
 
 @keyframes pulse-sensor {
-   0%, 100% {
-      box-shadow: 
+   0%,
+   100% {
+      box-shadow:
          0 0 16px rgba(14, 165, 233, 0.4),
          0 6px 16px rgba(0, 0, 0, 0.12);
    }
    50% {
-      box-shadow: 
+      box-shadow:
          0 0 26px rgba(14, 165, 233, 0.75),
          0 6px 16px rgba(0, 0, 0, 0.12);
    }
 }
 
 .pokedex-wrapper > h1 {
-   font-family: 'Outfit', -apple-system, sans-serif;
+   font-family:
+      "Outfit",
+      -apple-system,
+      sans-serif;
    font-size: clamp(2.5rem, 5.5vw, 4.2rem);
    font-weight: 900;
    letter-spacing: -0.02em;
@@ -160,4 +208,3 @@
    -webkit-text-fill-color: #64748b;
    margin-top: 0.4rem;
 }
-

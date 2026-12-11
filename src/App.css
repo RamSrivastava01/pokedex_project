@@ -4,3 +4,69 @@
    flex-direction: column;
    position: relative;
 }
+.pokedex-heading {
+   align-self: center;
+   margin: 1.5rem 1rem 0;
+   padding: 0.5rem 1.1rem 0.58rem;
+   position: relative;
+   isolation: isolate;
+   font-family: "Outfit", sans-serif;
+   font-size: clamp(2rem, 5vw, 3.45rem);
+   font-weight: 900;
+   line-height: 1;
+   letter-spacing: -0.055em;
+   text-transform: uppercase;
+   text-shadow: 0 3px 0 #991b1b, 0 7px 18px rgba(153, 27, 27, 0.26);
+}
+
+.pokedex-heading::before {
+   content: "";
+   position: absolute;
+   z-index: -1;
+   inset: 0;
+   border: 2px solid #1e293b;
+   border-radius: 0.85rem;
+   background:
+      radial-gradient(circle at 0.85rem 50%, #e0f2fe 0 0.24rem, #38bdf8 0.27rem 0.46rem, transparent 0.49rem),
+      linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+   box-shadow: 0 5px 0 #1e293b, 0 11px 22px rgba(15, 23, 42, 0.16);
+}
+
+.pokedex-heading a {
+   display: block;
+   padding-left: 1.15rem;
+   color: #ef4444;
+   text-decoration: none;
+   transition: color 180ms ease, transform 180ms ease;
+}
+
+.pokedex-heading a::after {
+   content: "NATIONAL ARCHIVE";
+   display: block;
+   margin-top: 0.36rem;
+   color: #475569;
+   font-family: "Plus Jakarta Sans", sans-serif;
+   font-size: 0.19em;
+   font-weight: 800;
+   letter-spacing: 0.32em;
+   text-align: center;
+   text-shadow: none;
+}
+
+.pokedex-heading a:hover {
+   color: #dc2626;
+   transform: translateY(-2px);
+}
+
+.pokedex-heading a:focus-visible {
+   outline: 3px solid #0ea5e9;
+   outline-offset: 0.45rem;
+   border-radius: 0.3rem;
+}
+
+@media (max-width: 420px) {
+   .pokedex-heading {
+      margin-top: 1rem;
+      padding-inline: 0.8rem;
+   }
+}
