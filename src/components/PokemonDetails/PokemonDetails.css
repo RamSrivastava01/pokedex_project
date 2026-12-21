@@ -152,6 +152,73 @@
    text-transform: capitalize;
 }
 
+.related-pokemon {
+   width: min(100%, 760px);
+   margin-top: -1.75rem;
+   padding: clamp(1.35rem, 4vw, 2rem);
+   border: 1px solid rgba(251, 146, 60, 0.28);
+   border-radius: 1.5rem;
+   background:
+      radial-gradient(circle at 95% 0%, rgba(251, 146, 60, 0.19), transparent 34%),
+      rgba(255, 255, 255, 0.76);
+   box-shadow: 0 16px 35px rgba(15, 23, 42, 0.1);
+   backdrop-filter: blur(14px);
+}
+
+.related-pokemon-title {
+   display: flex;
+   align-items: center;
+   gap: 0.65rem;
+   margin: 0 0 1.1rem;
+   color: #9a3412;
+   font-family: "Outfit", sans-serif;
+   font-size: clamp(1.2rem, 3vw, 1.55rem);
+   font-weight: 800;
+   letter-spacing: -0.025em;
+   text-transform: capitalize;
+}
+
+.related-pokemon-title::before {
+   content: "";
+   width: 0.7rem;
+   height: 0.7rem;
+   flex: 0 0 auto;
+   border: 3px solid #7c2d12;
+   border-radius: 50%;
+   background: #fb923c;
+   box-shadow: 0 0 0 3px #ffedd5;
+}
+
+.related-pokemon-list {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+   gap: 0.7rem;
+   margin: 0;
+   padding: 0;
+   list-style: none;
+}
+
+.related-pokemon-item {
+   padding: 0.68rem 0.85rem;
+   border: 1px solid #fed7aa;
+   border-radius: 0.8rem;
+   color: #7c2d12;
+   background: rgba(255, 247, 237, 0.86);
+   font-size: 0.88rem;
+   font-weight: 800;
+   line-height: 1.1;
+   text-align: center;
+   text-transform: capitalize;
+   box-shadow: 0 3px 8px rgba(154, 52, 18, 0.06);
+   transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.related-pokemon-item:hover {
+   transform: translateY(-2px);
+   background: #ffedd5;
+   box-shadow: 0 7px 14px rgba(154, 52, 18, 0.13);
+}
+
 @keyframes pokemon-float {
    0%, 100% { transform: translateY(0); }
    50% { transform: translateY(-8px); }
@@ -178,9 +245,15 @@
       width: min(100%, 290px);
       margin: 0 auto;
    }
+
+   .related-pokemon {
+      margin-top: -1rem;
+      border-radius: 1.25rem;
+   }
 }
 
 @media (prefers-reduced-motion: reduce) {
    .pokemon-artwork img { animation: none; }
-   .pokemon-stat { transition: none; }
+   .pokemon-stat,
+   .related-pokemon-item { transition: none; }
 }

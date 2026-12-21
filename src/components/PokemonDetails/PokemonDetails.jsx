@@ -1,32 +1,23 @@
-import axios from "axios";
-import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import "./PokemonDetails.css";
+import usePokemonList from "../../hooks/usePokemonList.js";
+import usePokemonDetails from "../../hooks/usePokemonDetails.js";
 
-function PokemonDetails() {
-   const [pokemon, setPokemon] = useState({});
+function PokemonDetails({ pokemonName }) {
+   // The :id in /pokemon/:id is available through useParams().
    const { id } = useParams();
+   const { pokemon, isLoading, error } = usePokemonDetails(id, pokemonName);
 
-   async function downloadPokemon() {
-      const response = await axios.get(
-         `https://pokeapi.co/api/v2/pokemon/${id}`,
-      );
+   //fetching the pokemons on the basis of Type
+   const { pokemonListState } = usePokemonList(
+      `https://pokeapi.co/api/v2/type/${pokemon?.types?.[0] ?? "fire"}`,
+      true,
+   );
 
-      // console.log(response.data);
-      setPokemon({
-         name: response.data.name,
-         image: response.data.sprites.other.dream_world.front_default,
-         weight: response.data.weight,
-         height: response.data.height,
-         types: response.data.types.map((t) => {
-            return t.type.name;
-         }),
-      });
-   }
-
-   useEffect(() => {
-      downloadPokemon();
-   }, []);
+   if (isLoading)
+      return <main className="pokemon-details-wrapper">Loading...</main>;
+   if (error) return <main className="pokemon-details-wrapper">{error}</main>;
+   if (!pokemon) return null;
 
    return (
       <main className="pokemon-details-wrapper">
@@ -61,6 +52,24 @@ function PokemonDetails() {
                </div>
             </div>
          </section>
+         {pokemon.types && (
+            <div className="related-pokemon">
+               <h2 className="related-pokemon-title">
+                  More {pokemon.types[0]} type Pokémon
+               </h2>
+               <ul className="related-pokemon-list">
+                  {pokemonListState.pokemonList &&
+                     pokemonListState.pokemonList.map((p) => (
+                        <li
+                           className="related-pokemon-item"
+                           key={p.pokemon.name}
+                        >
+                           {p.pokemon.name}
+                        </li>
+                     ))}
+               </ul>
+            </div>
+         )}
       </main>
    );
 }
